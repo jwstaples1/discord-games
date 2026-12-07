@@ -1,5 +1,16 @@
-import "./ConnectionsWordCard.css"
+import "./ConnectionsWordCard.css";
 
-export const ConnectionsWordCard = (props: { word: string }) => {
-    return <div className="word">{props.word}</div>
-}
+export const ConnectionsWordCard = (props: {
+  word: string;
+  onClick?: () => void;
+  selected?: boolean;
+}) => {
+  return (
+    <button
+      className={`word ${props.selected ? "selected" : ""}`}
+      onClick={props.onClick}
+    >
+      {props.word}
+    </button>
+  );
+};
