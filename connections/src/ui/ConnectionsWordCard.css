@@ -1,0 +1,19 @@
+.word {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.8em;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background-color: #efefe6;
+    border-radius: 15px;
+}
+
+.selected {
+    background-color: #5a594e;
+    color: #efefe6;
+
+    transition: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
