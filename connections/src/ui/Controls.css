@@ -1,0 +1,33 @@
+#controls {
+  display: flex;
+
+  gap: 20px;
+}
+
+#controls > button {
+  min-width: 5vw;
+  min-height: 5vh;
+  border-radius: 30px;
+
+  color: black;
+  border: 1px solid black;
+
+  cursor: pointer;
+  background-color: transparent;
+
+  font-size: 1.8em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+
+  padding: 20px 30px;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+#controls > button:disabled {
+  color: darkgray;
+  border-color: darkgray;
+  cursor: auto;
+}

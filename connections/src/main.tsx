@@ -1,9 +1,11 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { WordGrid } from "./ui/WordGrid.tsx";
+import { ConnectionsGame } from "./ui/ConnectionsGame.tsx";
+
+import "./main.css";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <WordGrid />
+    <ConnectionsGame />
   </StrictMode>,
 );

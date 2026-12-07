@@ -1,0 +1,35 @@
+#mistakesContainer {
+  display: flex;
+  align-items: center;
+
+  color: #5a594e;
+}
+
+#mistakes {
+  font-size: 1.8em;
+  padding: 30px 0;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#mistakeCountContainer {
+  display: flex;
+  margin-left: 20px;
+
+  gap: 20px;
+}
+
+.mistakeCount {
+  width: 1.8em;
+  height: 1.8em;
+  background-color: #5a594e;
+  border-radius: 50%;
+
+  opacity: 1;
+
+  transition: opacity 0.2s ease;
+}
+
+.used {
+  opacity: 0;
+}
